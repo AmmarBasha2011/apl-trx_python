@@ -1,20 +1,20 @@
 {
-  "name": "trx_python",
-  "package": "trx-python",
-  "version": "1.0.0",
-  "title": "مكتبة trx_python — مكتبة trx للغة APL للغة APL",
-  "description": "مكتبة trx للغة APL. كلمات عربية للغة APL تلف حزمة trx.",
-  "entry": "trx_python_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "trx-python"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "trx_python"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-trx_python"
+ "name": "trx_python",
+ "package": "trx-python",
+ "version": "1.0.0",
+ "title": "مكتبة trx_python للغة APL",
+ "description": "مكتبة trx للغة APL. كلمات عربية للغة APL تلف حزمة trx.",
+ "entry": "trx_python_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "trx-python"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "trx_python"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-trx_python"
 }
